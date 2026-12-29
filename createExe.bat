@@ -1,0 +1,1 @@
+pyinstaller --noconfirm --clean --onedir --windowed --name Transcribition main.py
